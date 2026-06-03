@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600" fill="none">
+  <rect width="800" height="600" rx="32" fill="#111111"/>
+  <rect x="40" y="40" width="720" height="520" rx="24" fill="#1A1A1A" stroke="#FF6A00" stroke-width="4" stroke-dasharray="16 14"/>
+  <circle cx="400" cy="250" r="88" fill="#222222" stroke="#FF6A00" stroke-width="6"/>
+  <path d="M400 196C376 196 356 216 356 240C356 266 374 282 398 304C399 305 401 305 402 304C426 282 444 266 444 240C444 216 424 196 400 196Z" fill="#FF6A00"/>
+  <rect x="220" y="388" width="360" height="18" rx="9" fill="#2D2D2D"/>
+  <rect x="274" y="426" width="252" height="16" rx="8" fill="#2D2D2D"/>
+  <text x="400" y="500" text-anchor="middle" fill="#FFFFFF" font-size="32" font-family="Arial, Helvetica, sans-serif">Reemplaza con tu imagen de producto</text>
+</svg>
